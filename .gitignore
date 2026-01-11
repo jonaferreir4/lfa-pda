@@ -1,0 +1,38 @@
+# Arquivos de compilação Java
+*.class
+
+# Pastas de saída (build)
+/target/
+/build/
+
+# Arquivos de Log
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+
+# IDEs (Exemplos)
+# Eclipse
+.metadata
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+
+# Gradle
+.gradle/
+build/
+
+# Arquivos de pacote (JARs, WARs) - Se gerados localmente
+*.jar
+*.war
